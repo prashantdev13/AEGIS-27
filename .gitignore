@@ -1,0 +1,2 @@
+# Keep bulk vault data local unless explicitly tracked
+01_AI_Vault/b*/
