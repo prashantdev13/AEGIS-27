@@ -3,21 +3,30 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>AEGIS-27 — Agentic Desktop Installer</title>
+<title>AEGIS-27 v2.0 — Agentic Hub & Desktop Installer</title>
 <style>
   body { margin:0; font-family: system-ui, sans-serif; background:#0b0f17; color:#e6edf7; display:flex; align-items:center; justify-content:center; min-height:100vh; padding:20px; }
-  .box { max-width:640px; width:100%; background:#131a26; border:1px solid #243044; border-radius:16px; padding:28px; }
-  h1 { margin:0 0 8px; font-size:26px; color:#38bdf8; }
-  p { color:#93a4bc; line-height:1.5; }
+  .box { max-width:700px; width:100%; background:#131a26; border:1px solid #243044; border-radius:16px; padding:28px; }
+  .tag { display:inline-block; background:#0f293a; color:#38bdf8; border:1px solid #1e4d6b; padding:4px 10px; border-radius:999px; font-size:12px; font-weight:700; margin-bottom:10px; }
+  h1 { margin:0 0 8px; font-size:28px; color:#38bdf8; }
+  p { color:#93a4bc; line-height:1.55; }
+  ul { color:#cbd5e1; line-height:1.65; padding-left:20px; }
   code { display:block; background:#090d14; padding:12px; border-radius:10px; color:#a5f3fc; margin:14px 0; overflow-x:auto; font-size:13px; }
   .btn { display:inline-block; margin-top:8px; padding:10px 18px; background:#38bdf8; color:#06131c; text-decoration:none; font-weight:700; border-radius:10px; }
 </style>
 </head>
 <body>
   <div class="box">
+    <span class="tag">v2.0 LOCAL-FIRST</span>
     <h1>AEGIS-27</h1>
-    <p>Lightweight Agentic Assistant & Local Vault. Install the desktop setup from the repository or run locally on Windows.</p>
-    <code>git clone https://github.com/prashantdev13/AEGIS-27.git &amp;&amp; cd AEGIS-27</code>
+    <p>Lightweight agentic hub, local research vault, phone-sync bridge, and Jiwa module integration built by Harbor Line Enterprise.</p>
+    <ul>
+      <li>Schedule conflict checks &amp; meeting briefs</li>
+      <li>Caller triage &amp; quick reply drafts</li>
+      <li>Jiwa module manifest + preserved third-party license notices</li>
+      <li>Debounced auto-GitHub synchronization</li>
+    </ul>
+    <code>git clone https://github.com/prashantdev13/AEGIS-27.git &amp;&amp; cd AEGIS-27 &amp;&amp; python aegis_desktop_app.py</code>
     <a class="btn" href="https://github.com/prashantdev13/AEGIS-27" target="_blank">Open GitHub Repository</a>
   </div>
 </body>
